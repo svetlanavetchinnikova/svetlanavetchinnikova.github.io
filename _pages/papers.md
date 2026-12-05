@@ -6,13 +6,28 @@ description:
 nav: true
 nav_order: 3
 ---
+<style>
+  .book { display: flex; align-items: flex-start; gap: 1.25rem; margin: 1rem 0 1.5rem; }
+  .book img { width: 110px; height: auto; flex: none; border: 1px solid rgba(128, 128, 128, 0.35); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); }
+  @media (max-width: 480px) { .book { flex-direction: column; } .book img { width: 90px; } }
+</style>
+
 <b>Books</b>
 
-Mauranen, Anna & Svetlana Vetchinnikova (eds.). 2020. <a href="https://doi.org/10.1017/9781108675000"> <i>Language Change: The impact of English as a Lingua Franca.</i> </a> Cambridge: Cambridge University Press.<br>
+<div class="book">
+  <a href="https://doi.org/10.1017/9781108675000"><img src="/assets/img/books/language_change_2020.jpg" alt="Cover of Language Change: The Impact of English as a Lingua Franca"></a>
+  <div>Mauranen, Anna & Svetlana Vetchinnikova (eds.). 2020. <a href="https://doi.org/10.1017/9781108675000"> <i>Language Change: The impact of English as a Lingua Franca.</i> </a> Cambridge: Cambridge University Press.</div>
+</div>
 
-Vetchinnikova, Svetlana. 2019. <a href="https://doi.org/10.1017/9781108758703"> <i>Phraseology and the Advanced Language Learner.</i></a> Cambridge: Cambridge University Press. <br>
+<div class="book">
+  <a href="https://doi.org/10.1017/9781108758703"><img src="/assets/img/books/phraseology_2019.jpg" alt="Cover of Phraseology and the Advanced Language Learner"></a>
+  <div>Vetchinnikova, Svetlana. 2019. <a href="https://doi.org/10.1017/9781108758703"> <i>Phraseology and the Advanced Language Learner.</i></a> Cambridge: Cambridge University Press.</div>
+</div>
 
-Filppula, Markku, Juhani Klemola, Anna Mauranen & Svetlana Vetchinnikova (eds.). 2017. <a href="https://doi.org/10.1515/9783110429657"> <i>Changing English: Global and local perspectives</i> </a> (Topics in English Linguistics).Berlin: Mouton de Gruyter. <br>
+<div class="book">
+  <a href="https://doi.org/10.1515/9783110429657"><img src="/assets/img/books/changing_english_2017.jpg" alt="Cover of Changing English: Global and Local Perspectives"></a>
+  <div>Filppula, Markku, Juhani Klemola, Anna Mauranen & Svetlana Vetchinnikova (eds.). 2017. <a href="https://doi.org/10.1515/9783110429657"> <i>Changing English: Global and local perspectives</i> </a> (Topics in English Linguistics). Berlin: Mouton de Gruyter.</div>
+</div>
 
 <b>Peer-reviewed articles</b>
 
