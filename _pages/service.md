@@ -44,7 +44,7 @@ Routledge</i> <br>
 
 <b>Organisation of scientific meetings and workshops</b>
 
-2027 &nbsp;	HCAS symposium “Emergence in intelligent systems: biological, social &amp; artificial”, with Intelligence<sup>3</sup> fellows and PIs <br>
+2027 &nbsp;	“Emergence in intelligent systems: biological, social &amp; artificial”, co-organizer, Helsinki Collegium for Advanced Studies, University of Helsinki, 15–17 October 2027 <br>
 2026 – &nbsp;	Many Intelligences Reading Group, with Intelligence<sup>3</sup> fellows, at HCAS <br>
 2025 – 2026 &nbsp;	Bayesian Brain Reading Group, with Intelligence<sup>3</sup> fellows, at HCAS <br>
 2024 – &nbsp;	HCAS Data Sessions <br>
