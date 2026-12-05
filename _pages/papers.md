@@ -7,9 +7,9 @@ nav: true
 nav_order: 3
 ---
 <style>
-  .book { display: flex; align-items: flex-start; gap: 1.25rem; margin: 1rem 0 1.5rem; }
+  .book { display: flex; align-items: center; gap: 1.25rem; margin: 1rem 0 1.5rem; }
   .book img { width: 110px; height: auto; flex: none; border: 1px solid rgba(128, 128, 128, 0.35); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); }
-  @media (max-width: 480px) { .book { flex-direction: column; } .book img { width: 90px; } }
+  @media (max-width: 480px) { .book { flex-direction: column; align-items: flex-start; } .book img { width: 90px; } }
 </style>
 
 <b>Books</b>
