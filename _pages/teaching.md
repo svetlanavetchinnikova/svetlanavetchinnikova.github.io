@@ -19,7 +19,7 @@ nav_order: 5
 <b>Upcoming:</b> intensive two-week course <i>Idiosyncratic Entrenchment: Language Variation and Change within the Individual</i> at the <a href="https://center.uoregon.edu/LSA/2027/">2027 Linguistic Society of America (LSA) Summer Institute</a>, University of Oregon, Eugene, USA, 12–23 July 2027.
 </div>
 
-<b>Courses</b>
+<b>BA and MA courses</b>
 
 <ul>
 <li><a href="#phraseology">Phraseology and Language Learning</a></li>
@@ -38,22 +38,23 @@ nav_order: 5
 <div class="entry"><div class="yr">2023</div><div>A series of workshops “Data Analysis with R”, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>
 <div class="entry"><div class="yr">2022</div><div>A full-day workshop “Corpus Linguistic Methods for the SSH”, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>
 
-<b>Summer and winter schools</b>
+<b>Intensive courses</b>
 
-<div class="sub"><i>Helsinki Collegium Winter School for Doctoral Students</i></div>
+<div class="entry"><div class="yr">2027</div><div>Two-week intensive course <i>Idiosyncratic Entrenchment: Language Variation and Change within the Individual</i>, <a href="https://center.uoregon.edu/LSA/2027/">Linguistic Society of America (LSA) Summer Institute</a>, University of Oregon, Eugene, USA, 12–23 July</div></div>
+<div class="entry"><div class="yr">2019</div><div>Co-organizer and teacher, Helsinki Summer School, University of Helsinki (8 hours): <i>English as a Lingua Franca – a New Language?</i></div></div>
+<div class="entry"><div class="yr">2017</div><div>Co-organizer and teacher, Helsinki Summer School, University of Helsinki (20 hours): <i>English as a Lingua Franca: Changing Language Practices</i></div></div>
+<div class="entry"><div class="yr">2015</div><div>Co-organizer and teacher, Helsinki Summer School, University of Helsinki (20 hours)</div></div>
+
+<br>
+<b>Doctoral training</b>
+
+<div class="sub"><i>Helsinki Collegium Winter School for Doctoral Students</i>. Responsible organizer: programme, course descriptions and speaker line-up.</div>
 
 <div class="entry"><div class="yr">2027</div><div>Chair of the Organizing Committee and panelist: “A scholar and an academic citizen: Reconciling Freedom, Responsibility, and the Institution”</div></div>
 <div class="entry"><div class="yr">2026</div><div>Chair of the Organizing Committee and panelist: “No Scholar is an Island: Communicating, Collaborating, and Connecting in Academia”</div></div>
 <div class="entry"><div class="yr">2025</div><div>Chair of the Organizing Committee and panelist: “Getting Your Research Out There: Contemporary Approaches to Academic Writing, Publishing, and Outreach”</div></div>
 <div class="entry"><div class="yr">2024</div><div>Member of the Organizing Committee and panelist: “Navigating Disciplinarity and Interdisciplinarity”</div></div>
 <div class="entry"><div class="yr">2022</div><div>Workshop teacher (8 hours)</div></div>
-
-<div class="sub"><i>Helsinki Summer School, University of Helsinki</i></div>
-
-<div class="entry"><div class="yr">2019</div><div>Teacher (8 hours): <i>English as a Lingua Franca – a New Language?</i></div></div>
-<div class="entry"><div class="yr">2017</div><div>Coordinator and teacher (20 hours): <i>English as a Lingua Franca: Changing Language Practices</i></div></div>
-<div class="entry"><div class="yr">2015</div><div>Coordinator and teacher (20 hours)</div></div>
-
 
 <hr>
 
