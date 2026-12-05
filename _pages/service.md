@@ -45,9 +45,8 @@ Routledge</i> <br>
 <b>Organisation of scientific meetings and workshops</b>
 
 2027 &nbsp;	“Emergence in intelligent systems: biological, social &amp; artificial”, co-organizer, Helsinki Collegium for Advanced Studies, University of Helsinki, 15–17 October 2027 <br>
-2024 – &nbsp;	HCAS Data Sessions <br>
+2023 – &nbsp;	HCAS Data Sessions: a biweekly data session for HCAS fellows and other City Centre researchers in the SSH fields, Helsinki Collegium for Advanced Studies, University of Helsinki <br>
 2023 &nbsp;	<a href="https://blogs.helsinki.fi/interdisciplinaryfoundations/"> “Theoretical Foundations for Interdisciplinarity”</a>, co-organizer, Helsinki Collegium for Advanced Studies <br>
-2023 – 2024 &nbsp;	A biweekly data session “Data analysis with R” for HCAS fellows and other City Centre researchers in the SSH fields, Helsinki Collegium for Advanced Studies, University of Helsinki <br>
 2023 &nbsp;	A series of workshops “Data Analysis with R”, Helsinki Collegium for Advanced Studies, University of Helsinki <br>
 2022 &nbsp;	A full-day workshop “Corpus Linguistic Methods for the SSH”, Helsinki Collegium for Advanced Studies, University of Helsinki <br>
 2017 &nbsp;	10th Anniversary Conference of English as a Lingua Franca: “ELF and Changing English”, co-organizer, University of Helsinki <br>
