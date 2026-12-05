@@ -33,6 +33,14 @@ Studies in Variation, Contacts, and Change in English (e-series)<br>
 Status Quaestionis<br>
 Routledge</i> <br>
 
+<b>Positions of trust</b>
+
+2026 – &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Member of the City Centre Campus Research Infrastructure Committee <br>
+2023 – &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Member of the Innovation Council of the University of Helsinki <br>
+2023 – &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Member of the Research Committee of the Helsinki Institute for Social Sciences and Humanities (HSSH) <br>
+2022 – &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Member of the Internal Committee for Academic Affairs of the Helsinki Collegium for Advanced Studies <br>
+2021 – 2023 &nbsp; Deputy Member of the Board of the Helsinki Collegium for Advanced Studies <br>
+
 <b>Organisation of scientific meetings</b>
 
 2023 &nbsp;	<a href="https://blogs.helsinki.fi/interdisciplinaryfoundations/"> “Theoretical Foundations for Interdisciplinarity”</a>, co-organizer, Helsinki Collegium for Advanced Studies <br>
