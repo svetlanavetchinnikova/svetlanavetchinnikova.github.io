@@ -6,11 +6,13 @@ description: (a selection)
 nav: true
 nav_order: 4
 ---
-<b>Upcoming talks</b>
+<b>2026</b>
 
-<i>Idiosyncratic entrenchment: Usage shapes grammar at the individual level too! </i>, lecture series “Variation within (and across) the individual” (invited), the Munich Center for Linguistics at LMU Munich, 17 December <br>
+with Lilian O’Brien, <i>The side-effect effect and “intentionally”</i>, the 33rd Annual Meeting of the European Society for Philosophy and Psychology (ESPP), 30 June–3 July, Utrecht, the Netherlands<br>
 
 <b>2025</b>
+
+<i>Idiosyncratic entrenchment: Usage shapes grammar at the individual level too!</i> (invited), lecture series “Variation within (and across) the individual”, the Munich Center for Linguistics at LMU Munich, 17 December<br>
 
 with Mikhail Zolotilin, <i>Perceptual chunking of spontaneous speech: Bridging structure and statistics </i>, 58th Annual Meeting of the Societas Linguistica Europaea, 26–29 August, Bordeaux, France<br>
 
@@ -21,6 +23,8 @@ with Mikhail Zolotilin, <i>Using relative entropy to track disciplinary developm
 with Mikhail Zolotilin, <i>The role of surprisal in perceptual chunking of spontaneous speech </i>  (poster), Rational Approaches in Language Science (RAILS), 13–15 February, Saarbruecken, Germany<br>
 
 <b>2024</b>
+
+<i>Making your speech processable: The function of linguistic devices in perceptual chunking</i> (invited), Roundtable on Information structure organized by Gerard O’Grady, Cardiff University, 12–13 November<br>
 
 <i>Idiosyncratic entrenchment and linguistic individuality: Case studies of an online blog community</i> (invited), <a href="https://www.dariadayter.org/osso" > lecture series “Online Selves - Self Online (OSSO)” </a> hosted by Daria Dayter (Tampere University) and Sofia Rüdiger (University of Bayreuth), 23 October
 
@@ -36,19 +40,19 @@ with Mikhail Zolotilin, <i>The role of surprisal in perceptual chunking of spont
 
 <b>2023</b>
 
-<i>Perceptual chunking of spontaneous speech: What can we learn from neuroscience?</i> (invited), <a href="https://blogs.helsinki.fi/langnet-2016-2019/"> Langnet Winter School </a>, University of Helsinki <br>
+<i>Perceptual chunking of spontaneous speech: What can we learn from neuroscience?</i> (invited), <a href="https://blogs.helsinki.fi/langnet-2016-2019/"> Langnet Winter School </a>, 8 December, University of Helsinki <br>
 
 <i>Disciplinary community as a complex adaptive system</i>, <a href="https://tint-helsinki.fi/?page_id=27"> Perspectives on Science seminar </a>, TINT Centre for Philosophy of Social Science, 16 October, University of Helsinki<br>
 
 <i>Disciplinary communities: contact, variation and change</i>, <a href="https://www.helsinki.fi/en/researchgroups/diversity-linguistics"> Helsinki Diversity Linguistics Group (HALS) </a> meeting, 29 September, University of Helsinki <br>
 
-<i>Chunking up speech in real-time: Linguistic predictors and cognitive constraints</i>, Boğaziçi University<br>
+<i>Chunking up speech in real-time: Linguistic predictors and cognitive constraints</i>, 9 March, Boğaziçi University, Turkey<br>
 
 <i>Exploring individual variation in constructional schematicity with mixed models</i>, ICCG12, Prague <br>
 
 <i>Exploring individual variation in constructional schematicity with mixed models</i>, Corpus Linguistics, Lancaster <br>
 
-<i>Perceptual chunking of spontaneous speech: Linguistic cues and cognitive constraints</i>, ICLC, Dusseldorf<br>
+<i>Perceptual chunking of spontaneous speech: Linguistic cues and cognitive constraints</i>, ICLC16, Düsseldorf<br>
 
 <b>2022</b>
 
@@ -58,11 +62,11 @@ with Mikhail Zolotilin, <i>The role of surprisal in perceptual chunking of spont
 
 <i>Estimating chunking ability of L2 listeners and ’chunkability’ of speech</i>, SALC8, Turku <br>
 
-<i>Chunking at the individuel level</i>, ICAME 43, Cambridge<br>
+<i>Chunking at the individual level</i>, ICAME 43, Cambridge<br>
+
+with Maria Khachaturyan and Maria Kuteeva, <a href="https://www.youtube.com/watch?v=axJmyCf4pms&t=3s"> <i>What’s a language error?</i></a> Kollegium talks at Think Corner, 9 December, University of Helsinki<br>
 
 <b>2021</b>
-
-with Maria Khachaturyan and Maria Kuteeva, <a href="https://www.youtube.com/watch?v=axJmyCf4pms&t=3s"> <i>What’s a language error?</i></a> Kollegium talks at Think Corner, University of Helsinki<br>
 
 <i>Individual differences in chunk boundary perception</i>, AILA World Congress 19, Groningen (virtual)<br>
 
