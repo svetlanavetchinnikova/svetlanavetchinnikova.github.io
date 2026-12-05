@@ -22,14 +22,14 @@ nav_order: 5
 <b>Courses</b>
 
 <ul>
-<li><a href="#phraseology">Phraseology and Language Learning</a> (BA, 5 cr)</li>
-<li><a href="#testing">Language Testing</a> (MA, 5 cr)</li>
-<li><a href="#quantitative">Quantitative Methods in Applied Linguistics</a> (MA, 5 cr)</li>
-<li><a href="#writing">Academic Writing</a> (BA, 5 cr)</li>
-<li><a href="#vocabulary">Applied Linguistic Perspectives on Vocabulary</a> (MA, 5 cr)</li>
-<li>Topics in English Linguistics Online (BA, 5 cr; developed with Maura Ratia)</li>
-<li>Approaches to Language Patterning (MA, 5 cr; developed with Turo Hiltunen)</li>
-<li>Topics in English Linguistics I (BA, 5 cr; co-taught with Elizabeth Peterson)</li>
+<li><a href="#phraseology">Phraseology and Language Learning</a></li>
+<li><a href="#testing">Language Testing</a></li>
+<li><a href="#quantitative">Quantitative Methods in Applied Linguistics</a></li>
+<li><a href="#writing">Academic Writing</a></li>
+<li><a href="#vocabulary">Applied Linguistic Perspectives on Vocabulary</a></li>
+<li>Topics in English Linguistics Online (developed with Maura Ratia)</li>
+<li>Approaches to Language Patterning (developed with Turo Hiltunen)</li>
+<li>Topics in English Linguistics I (co-taught with Elizabeth Peterson)</li>
 <li>Proseminar in Applied Linguistics</li>
 </ul>
 
@@ -50,11 +50,10 @@ nav_order: 5
 
 <div class="sub"><i>Helsinki Summer School, University of Helsinki</i></div>
 
-<div class="entry"><div class="yr">2019</div><div>Teacher (8 hours)</div></div>
-<div class="entry"><div class="yr">2017</div><div>Coordinator and teacher (20 hours)</div></div>
+<div class="entry"><div class="yr">2019</div><div>Teacher (8 hours): <i>English as a Lingua Franca – a New Language?</i></div></div>
+<div class="entry"><div class="yr">2017</div><div>Coordinator and teacher (20 hours): <i>English as a Lingua Franca: Changing Language Practices</i></div></div>
 <div class="entry"><div class="yr">2015</div><div>Coordinator and teacher (20 hours)</div></div>
 
-Intensive 5 cr courses I developed for the Helsinki Summer School: <i>English as a Lingua Franca: Changing Language Practices</i> and <i>English as a Lingua Franca – a New Language?</i>
 
 <hr>
 
