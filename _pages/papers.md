@@ -38,3 +38,9 @@ Hynninen, Niina, Kaisa Pietikäinen & Svetlana Vetchinnikova (authors listed in 
 
 Vetchinnikova, Svetlana. 2015. <a href="https://doi.org/10.1515/jelf-2015-0019" > Usage-based recycling or creative exploitation of the shared code? The case of phraseological patterning</a> <i>Journal of English as a Lingua Franca</i> 4(2), 223-252.<a href="https://helda.helsinki.fi/server/api/core/bitstreams/10c6a572-dfa7-4d43-a7f8-19063cae4e03/content" > [pdf] </a> <br>
 
+
+<b>Essays and professional publications</b>
+
+Vetchinnikova, Svetlana. 2026. Interdisciplinarity from the perspectives of human, artificial, and collective intelligence. <i>Helsinki Collegium for Advanced Studies Newsletter</i>, 6–7. <a href="/assets/pdf/Vetchinnikova_2026_Interdisciplinarity_HCAS_Newsletter.pdf"> [pdf] </a> <br>
+
+O’Brien, Lilian, Walter Rech & Svetlana Vetchinnikova. 2024. Theoretical foundations for interdisciplinarity. <i>Helsinki Collegium for Advanced Studies Newsletter</i>, 18–20. <a href="/assets/pdf/OBrien_Rech_Vetchinnikova_2024_Theoretical_foundations_HCAS_Newsletter.pdf"> [pdf] </a> <br>
