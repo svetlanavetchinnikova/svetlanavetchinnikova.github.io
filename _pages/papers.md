@@ -41,6 +41,6 @@ Vetchinnikova, Svetlana. 2015. <a href="https://doi.org/10.1515/jelf-2015-0019" 
 
 <b>Essays and professional publications</b>
 
-Vetchinnikova, Svetlana. 2026. Interdisciplinarity from the perspectives of human, artificial, and collective intelligence (Letter from the Deputy Director). <i>Helsinki Collegium for Advanced Studies Newsletter 2026</i>, 6–7. <a href="/assets/pdf/Vetchinnikova_2026_Interdisciplinarity_HCAS_Newsletter.pdf"> [pdf] </a> <br>
+Vetchinnikova, Svetlana. 2026. Interdisciplinarity from the perspectives of human, artificial, and collective intelligence. <i>Helsinki Collegium for Advanced Studies Newsletter</i>, 6–7. <a href="/assets/pdf/Vetchinnikova_2026_Interdisciplinarity_HCAS_Newsletter.pdf"> [pdf] </a> <br>
 
-O’Brien, Lilian, Walter Rech & Svetlana Vetchinnikova. 2024. Theoretical foundations for interdisciplinarity. In Selection of HCAS events in 2023–2024, <i>Helsinki Collegium for Advanced Studies Newsletter 2024</i>, 18–20. <a href="/assets/pdf/OBrien_Rech_Vetchinnikova_2024_Theoretical_foundations_HCAS_Newsletter.pdf"> [pdf] </a> <br>
+O’Brien, Lilian, Walter Rech & Svetlana Vetchinnikova. 2024. Theoretical foundations for interdisciplinarity. <i>Helsinki Collegium for Advanced Studies Newsletter</i>, 18–20. <a href="/assets/pdf/OBrien_Rech_Vetchinnikova_2024_Theoretical_foundations_HCAS_Newsletter.pdf"> [pdf] </a> <br>
