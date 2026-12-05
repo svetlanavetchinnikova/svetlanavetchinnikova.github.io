@@ -45,8 +45,6 @@ Routledge</i> <br>
 <b>Organisation of scientific meetings and workshops</b>
 
 2027 &nbsp;	“Emergence in intelligent systems: biological, social &amp; artificial”, co-organizer, Helsinki Collegium for Advanced Studies, University of Helsinki, 15–17 October 2027 <br>
-2026 – &nbsp;	Many Intelligences Reading Group, with Intelligence<sup>3</sup> fellows, at HCAS <br>
-2025 – 2026 &nbsp;	Bayesian Brain Reading Group, with Intelligence<sup>3</sup> fellows, at HCAS <br>
 2024 – &nbsp;	HCAS Data Sessions <br>
 2023 &nbsp;	<a href="https://blogs.helsinki.fi/interdisciplinaryfoundations/"> “Theoretical Foundations for Interdisciplinarity”</a>, co-organizer, Helsinki Collegium for Advanced Studies <br>
 2023 – 2024 &nbsp;	A biweekly data session “Data analysis with R” for HCAS fellows and other City Centre researchers in the SSH fields, Helsinki Collegium for Advanced Studies, University of Helsinki <br>
