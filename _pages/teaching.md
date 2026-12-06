@@ -43,15 +43,15 @@ nav_order: 5
 <div class="entry"><div class="yr">2027</div><div>Two-week intensive course <i>Idiosyncratic Entrenchment: Language Variation and Change within the Individual</i>, <a href="https://center.uoregon.edu/LSA/2027/">Linguistic Society of America (LSA) Summer Institute</a>, University of Oregon, Eugene, USA, 12–23 July</div></div>
 <div class="entry"><div class="yr">2019</div><div>Teacher, Helsinki Summer School, University of Helsinki (8 hours): <i>English as a Lingua Franca and Multilingualism</i></div></div>
 <div class="entry"><div class="yr">2017</div><div>Co-organizer and teacher, Helsinki Summer School, University of Helsinki (20 hours): <i>English as a Lingua Franca: Changing Language Practices</i></div></div>
-<div class="entry"><div class="yr">2015</div><div>Co-organizer and teacher, Helsinki Summer School, University of Helsinki (20 hours): <i>English as a Lingua Franca – a New Language?</i></div></div>
+<div class="entry"><div class="yr">2015</div><div>Co-organizer and teacher, Helsinki Summer School, University of Helsinki (20 hours): <i>English as a Lingua Franca – A New Language?</i></div></div>
 
 <br>
 <b>Doctoral training</b>
 
 <div class="sub"><i>HCAS Winter School for Doctoral Students</i> – a three-day winter school at the Helsinki Collegium for Advanced Studies, University of Helsinki</div>
 
-<div class="entry"><div class="yr">2027</div><div>Chair of the Organizing Committee and panelist: <i>A scholar and an academic citizen: Reconciling Freedom, Responsibility, and the Institution</i></div></div>
-<div class="entry"><div class="yr">2026</div><div>Chair of the Organizing Committee and panelist: <i>No Scholar is an Island: Communicating, Collaborating, and Connecting in Academia</i></div></div>
+<div class="entry"><div class="yr">2027</div><div>Chair of the Organizing Committee and panelist: <i>A Scholar and an Academic Citizen: Reconciling Freedom, Responsibility, and the Institution</i></div></div>
+<div class="entry"><div class="yr">2026</div><div>Chair of the Organizing Committee and panelist: <i>No Scholar Is an Island: Communicating, Collaborating, and Connecting in Academia</i></div></div>
 <div class="entry"><div class="yr">2025</div><div>Chair of the Organizing Committee and panelist: <i>Getting Your Research Out There: Contemporary Approaches to Academic Writing, Publishing, and Outreach</i></div></div>
 <div class="entry"><div class="yr">2024</div><div>Member of the Organizing Committee and panelist: <i>Navigating Disciplinarity and Interdisciplinarity</i></div></div>
 <div class="entry"><div class="yr">2022</div><div>Workshop leader (8 hours)</div></div>
