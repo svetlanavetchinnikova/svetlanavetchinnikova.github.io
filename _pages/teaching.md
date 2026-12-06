@@ -17,7 +17,7 @@ nav_order: 5
 </style>
 
 <div class="upcoming">
-<b>Upcoming:</b> intensive two-week course <i>Idiosyncratic Entrenchment: Language Variation and Change within the Individual</i> at the <a href="https://center.uoregon.edu/LSA/2027/">2027 Linguistic Society of America (LSA) Summer Institute</a>, University of Oregon, Eugene, USA, 12–23 July 2027.
+<b>Upcoming:</b> 2-week course <i>Idiosyncratic Entrenchment: Language Variation and Change within the Individual</i> at the <a href="https://center.uoregon.edu/LSA/2027/">2027 Linguistic Society of America (LSA) Summer Institute</a>, University of Oregon, Eugene, USA, 12–23 July 2027.
 </div>
 
 <b>BA and MA courses</b>
@@ -41,7 +41,7 @@ nav_order: 5
 
 <b class="sec">Intensive courses</b>
 
-<div class="entry"><div class="yr">2027</div><div>Two-week intensive course <i>Idiosyncratic Entrenchment: Language Variation and Change within the Individual</i>, <a href="https://center.uoregon.edu/LSA/2027/">Linguistic Society of America (LSA) Summer Institute</a>, University of Oregon, Eugene, USA, 12–23 July</div></div>
+<div class="entry"><div class="yr">2027</div><div>2-week course <i>Idiosyncratic Entrenchment: Language Variation and Change within the Individual</i>, <a href="https://center.uoregon.edu/LSA/2027/">Linguistic Society of America (LSA) Summer Institute</a>, University of Oregon, Eugene, USA, 12–23 July</div></div>
 <div class="entry"><div class="yr">2019</div><div>Teacher, Helsinki Summer School, University of Helsinki (8 hours): <i>English as a Lingua Franca and Multilingualism</i></div></div>
 <div class="entry"><div class="yr">2017</div><div>Co-organizer and teacher, Helsinki Summer School, University of Helsinki (20 hours): <i>English as a Lingua Franca: Changing Language Practices</i></div></div>
 <div class="entry"><div class="yr">2015</div><div>Co-organizer and teacher, Helsinki Summer School, University of Helsinki (20 hours): <i>English as a Lingua Franca – A New Language?</i></div></div>
