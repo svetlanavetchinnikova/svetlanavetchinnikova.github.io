@@ -54,7 +54,7 @@ nav_order: 5
 <div class="entry"><div class="yr">2026</div><div>Chair of the Organizing Committee and panelist: <i>No Scholar Is an Island: Communicating, Collaborating, and Connecting in Academia</i></div></div>
 <div class="entry"><div class="yr">2025</div><div>Chair of the Organizing Committee and panelist: <i>Getting Your Research Out There: Contemporary Approaches to Academic Writing, Publishing, and Outreach</i></div></div>
 <div class="entry"><div class="yr">2024</div><div>Member of the Organizing Committee and panelist: <i>Navigating Disciplinarity and Interdisciplinarity</i></div></div>
-<div class="entry"><div class="yr">2022</div><div>Workshop leader (8 hours)</div></div>
+<div class="entry"><div class="yr">2022</div><div>Workshop leader (8 hours): <i>Writing and Getting Read</i></div></div>
 
 <hr>
 
