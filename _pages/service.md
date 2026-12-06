@@ -10,6 +10,7 @@ nav_order: 6
 <style>
   .entry { display: flex; gap: 1rem; margin-bottom: 0.4rem; }
   .entry .yr { flex: none; width: 7.5em; }
+  b.sec { display: block; margin-top: 1.8rem; }
 </style>
 
 <b>Editing</b>
@@ -19,7 +20,7 @@ nav_order: 6
 <div class="entry"><div class="yr">2014 – 2017</div><div>Editorial assistant, <i>Applied Linguistics</i> (Oxford University Press)</div></div>
 <div class="entry"><div class="yr">2012 – 2014</div><div>Editorial assistant, <i>Journal of English as a Lingua Franca</i> (De Gruyter)</div></div>
 
-<b>Peer review</b> 
+<b class="sec">Peer review</b> 
 
 <i>Cognitive Linguistics<br>
 Constructions<br>
@@ -39,7 +40,7 @@ Studies in Variation, Contacts, and Change in English (e-series)<br>
 Status Quaestionis<br>
 Routledge</i> <br>
 
-<b>Positions of trust</b>
+<b class="sec">Positions of trust</b>
 
 <div class="entry"><div class="yr">2026 –</div><div>Member of the City Centre Campus Research Infrastructure Committee</div></div>
 <div class="entry"><div class="yr">2023 –</div><div>Member of the Innovation Council of the University of Helsinki</div></div>
@@ -47,7 +48,7 @@ Routledge</i> <br>
 <div class="entry"><div class="yr">2022 –</div><div>Member of the Internal Committee for Academic Affairs of the Helsinki Collegium for Advanced Studies</div></div>
 <div class="entry"><div class="yr">2021 – 2023</div><div>Deputy Member of the Board of the Helsinki Collegium for Advanced Studies</div></div>
 
-<b>Organisation of scientific meetings</b>
+<b class="sec">Organisation of scientific meetings</b>
 
 <div class="entry"><div class="yr">2027</div><div>“Emergence in intelligent systems: biological, social &amp; artificial”, co-organizer, Helsinki Collegium for Advanced Studies, University of Helsinki, 15–17 October 2027</div></div>
 <div class="entry"><div class="yr">2023 –</div><div>HCAS Data Sessions: a biweekly data session for HCAS fellows and other City Centre researchers in the SSH fields, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>

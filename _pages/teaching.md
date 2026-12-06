@@ -13,6 +13,7 @@ nav_order: 5
   .upcoming { border-left: 4px solid var(--global-theme-color, #b509ac); padding: 0.6rem 1rem; margin: 0 0 1.5rem; }
   .sub { margin: 0.8rem 0 0.4rem; }
   [id] { scroll-margin-top: 90px; }
+  b.sec { display: block; margin-top: 1.8rem; }
 </style>
 
 <div class="upcoming">
@@ -22,31 +23,30 @@ nav_order: 5
 <b>BA and MA courses</b>
 
 <ul>
-<li><a href="#phraseology">Phraseology and Language Learning</a></li>
-<li><a href="#testing">Language Testing</a></li>
-<li><a href="#quantitative">Quantitative Methods in Applied Linguistics</a></li>
-<li><a href="#writing">Academic Writing</a></li>
-<li><a href="#vocabulary">Applied Linguistic Perspectives on Vocabulary</a></li>
-<li>Topics in English Linguistics Online (developed with Maura Ratia)</li>
-<li>Approaches to Language Patterning (developed with Turo Hiltunen)</li>
-<li>Topics in English Linguistics I (co-taught with Elizabeth Peterson)</li>
-<li>Proseminar in Applied Linguistics</li>
+<li><a href="#phraseology"><i>Phraseology and Language Learning</i></a></li>
+<li><a href="#testing"><i>Language Testing</i></a></li>
+<li><a href="#quantitative"><i>Quantitative Methods in Applied Linguistics</i></a></li>
+<li><a href="#writing"><i>Academic Writing</i></a></li>
+<li><a href="#vocabulary"><i>Applied Linguistic Perspectives on Vocabulary</i></a></li>
+<li><i>Topics in English Linguistics Online</i> (developed with Maura Ratia)</li>
+<li><i>Approaches to Language Patterning</i> (developed with Turo Hiltunen)</li>
+<li><i>Topics in English Linguistics I</i> (co-taught with Elizabeth Peterson)</li>
+<li><i>Proseminar in Applied Linguistics</i></li>
 </ul>
 
-<b>Workshops</b>
+<b class="sec">Workshops</b>
 
 <div class="entry"><div class="yr">2023</div><div>A series of workshops <i>Data Analysis with R</i>, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>
 <div class="entry"><div class="yr">2022</div><div>A full-day workshop <i>Corpus Linguistic Methods for the SSH</i>, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>
 
-<b>Intensive courses</b>
+<b class="sec">Intensive courses</b>
 
 <div class="entry"><div class="yr">2027</div><div>Two-week intensive course <i>Idiosyncratic Entrenchment: Language Variation and Change within the Individual</i>, <a href="https://center.uoregon.edu/LSA/2027/">Linguistic Society of America (LSA) Summer Institute</a>, University of Oregon, Eugene, USA, 12–23 July</div></div>
 <div class="entry"><div class="yr">2019</div><div>Teacher, Helsinki Summer School, University of Helsinki (8 hours): <i>English as a Lingua Franca and Multilingualism</i></div></div>
 <div class="entry"><div class="yr">2017</div><div>Co-organizer and teacher, Helsinki Summer School, University of Helsinki (20 hours): <i>English as a Lingua Franca: Changing Language Practices</i></div></div>
 <div class="entry"><div class="yr">2015</div><div>Co-organizer and teacher, Helsinki Summer School, University of Helsinki (20 hours): <i>English as a Lingua Franca – A New Language?</i></div></div>
 
-<br>
-<b>Doctoral training</b>
+<b class="sec">Doctoral training</b>
 
 <div class="sub"><i>HCAS Winter School for Doctoral Students</i> – a three-day winter school at the Helsinki Collegium for Advanced Studies, University of Helsinki</div>
 
@@ -58,7 +58,7 @@ nav_order: 5
 
 <hr>
 
-<b>Course descriptions</b>
+<b class="sec">Course descriptions</b>
 
 
 <b id="phraseology">Phraseology and Language Learning </b> <br>
