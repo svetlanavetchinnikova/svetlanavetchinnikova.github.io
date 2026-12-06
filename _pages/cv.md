@@ -31,4 +31,4 @@ Russian (native), English, Finnish
 
 <b class="sec">Hobbies</b>
 
-Endurance sports (cross-country skiing, open water swimming, running, cycling)
+Endurance sports (<a href="https://resultservice.fi/tulos/sivusto/2023/finlandia_freestyle/?action=show&amp;sarja=32NN">cross-country skiing</a>, open water swimming, running, cycling)
