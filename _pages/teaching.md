@@ -35,8 +35,8 @@ nav_order: 5
 
 <b>Workshops</b>
 
-<div class="entry"><div class="yr">2023</div><div>A series of workshops “Data Analysis with R”, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>
-<div class="entry"><div class="yr">2022</div><div>A full-day workshop “Corpus Linguistic Methods for the SSH”, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>
+<div class="entry"><div class="yr">2023</div><div>A series of workshops <i>Data Analysis with R</i>, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>
+<div class="entry"><div class="yr">2022</div><div>A full-day workshop <i>Corpus Linguistic Methods for the SSH</i>, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>
 
 <b>Intensive courses</b>
 
@@ -48,12 +48,12 @@ nav_order: 5
 <br>
 <b>Doctoral training</b>
 
-<div class="sub"><i>Helsinki Collegium Winter School for Doctoral Students</i></div>
+<div class="sub"><i>HCAS Winter School for Doctoral Students</i> – a three-day winter school at the Helsinki Collegium for Advanced Studies, University of Helsinki</div>
 
-<div class="entry"><div class="yr">2027</div><div>Chair of the Organizing Committee and panelist: “A scholar and an academic citizen: Reconciling Freedom, Responsibility, and the Institution”</div></div>
-<div class="entry"><div class="yr">2026</div><div>Chair of the Organizing Committee and panelist: “No Scholar is an Island: Communicating, Collaborating, and Connecting in Academia”</div></div>
-<div class="entry"><div class="yr">2025</div><div>Chair of the Organizing Committee and panelist: “Getting Your Research Out There: Contemporary Approaches to Academic Writing, Publishing, and Outreach”</div></div>
-<div class="entry"><div class="yr">2024</div><div>Member of the Organizing Committee and panelist: “Navigating Disciplinarity and Interdisciplinarity”</div></div>
+<div class="entry"><div class="yr">2027</div><div>Chair of the Organizing Committee and panelist: <i>A scholar and an academic citizen: Reconciling Freedom, Responsibility, and the Institution</i></div></div>
+<div class="entry"><div class="yr">2026</div><div>Chair of the Organizing Committee and panelist: <i>No Scholar is an Island: Communicating, Collaborating, and Connecting in Academia</i></div></div>
+<div class="entry"><div class="yr">2025</div><div>Chair of the Organizing Committee and panelist: <i>Getting Your Research Out There: Contemporary Approaches to Academic Writing, Publishing, and Outreach</i></div></div>
+<div class="entry"><div class="yr">2024</div><div>Member of the Organizing Committee and panelist: <i>Navigating Disciplinarity and Interdisciplinarity</i></div></div>
 <div class="entry"><div class="yr">2022</div><div>Workshop leader (8 hours)</div></div>
 
 <hr>
