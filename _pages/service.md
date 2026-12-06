@@ -50,10 +50,10 @@ Routledge</i> <br>
 
 <b class="sec">Organisation of scientific meetings</b>
 
-<div class="entry"><div class="yr">2027</div><div>“Emergence in intelligent systems: biological, social &amp; artificial”, co-organizer, Helsinki Collegium for Advanced Studies, University of Helsinki, 15–17 October 2027</div></div>
-<div class="entry"><div class="yr">2023 –</div><div>HCAS Data Sessions: a biweekly data session for HCAS fellows and other City Centre researchers in the SSH fields, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>
-<div class="entry"><div class="yr">2023</div><div><a href="https://blogs.helsinki.fi/interdisciplinaryfoundations/"> “Theoretical Foundations for Interdisciplinarity”</a>, co-organizer, Helsinki Collegium for Advanced Studies</div></div>
-<div class="entry"><div class="yr">2017</div><div>10th Anniversary Conference of English as a Lingua Franca: “ELF and Changing English”, co-organizer, University of Helsinki</div></div>
-<div class="entry"><div class="yr">2015</div><div>“Changing English: Integrating cognitive, social & typological perspectives” (ChangE 2015), conference secretary, University of Helsinki</div></div>
-<div class="entry"><div class="yr">2013</div><div>“Changing English: Contacts & Variation (ChangE 2013)”, conference secretary, University of Helsinki</div></div>
+<div class="entry"><div class="yr">2027</div><div><i>Emergence in Intelligent Systems: Biological, Social &amp; Artificial</i>, co-organizer, Helsinki Collegium for Advanced Studies, University of Helsinki, 15–17 October 2027</div></div>
+<div class="entry"><div class="yr">2023 –</div><div><i>HCAS Data Sessions</i>: a biweekly data session for HCAS fellows and other City Centre researchers in the SSH fields, Helsinki Collegium for Advanced Studies, University of Helsinki</div></div>
+<div class="entry"><div class="yr">2023</div><div><a href="https://blogs.helsinki.fi/interdisciplinaryfoundations/"><i>Theoretical Foundations for Interdisciplinarity</i></a>, co-organizer, Helsinki Collegium for Advanced Studies</div></div>
+<div class="entry"><div class="yr">2017</div><div><i>10th Anniversary Conference of English as a Lingua Franca: ELF and Changing English</i>, co-organizer, University of Helsinki</div></div>
+<div class="entry"><div class="yr">2015</div><div><i>Changing English: Integrating Cognitive, Social &amp; Typological Perspectives</i> (ChangE 2015), conference secretary, University of Helsinki</div></div>
+<div class="entry"><div class="yr">2013</div><div><i>Changing English: Contacts &amp; Variation</i> (ChangE 2013), conference secretary, University of Helsinki</div></div>
 
