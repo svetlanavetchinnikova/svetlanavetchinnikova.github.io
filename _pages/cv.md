@@ -23,11 +23,11 @@ nav_order: 7
 <div class="entry"><div class="yr">2023 –</div><div>Deputy Director, Helsinki Collegium for Advanced Studies</div></div>
 <div class="entry"><div class="yr">2021 – 2023</div><div>Core Fellow (University Researcher), Helsinki Collegium for Advanced Studies</div></div>
 <div class="entry"><div class="yr">2018 – 2020</div><div>University Lecturer, English Linguistics, University of Helsinki</div></div>
-<div class="entry"><div class="yr">2014 – 2018</div><div>Postdoctoral Researcher, PI Anna Mauranen, Department of Languages, University of Helsinki</div></div>
+<div class="entry"><div class="yr">2014 – 2018</div><div>Postdoctoral Researcher, Department of Languages, University of Helsinki</div></div>
 
 <b class="sec">Languages</b>
 
-Russian, English, Finnish
+Russian (native), English, Finnish
 
 <b class="sec">Hobbies</b>
 
